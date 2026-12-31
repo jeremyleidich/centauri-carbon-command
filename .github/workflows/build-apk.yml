@@ -1,4 +1,4 @@
-name: Build Centauri Carbon Command v3 APK
+name: Build Centauri Carbon Command v5 APK
 
 on:
   push:
@@ -51,6 +51,6 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Centauri-Carbon-Command-v3-APK
+          name: Centauri-Carbon-Command-v5-APK
           path: ${{ steps.findroot.outputs.dir }}/app/build/outputs/apk/debug/app-debug.apk
           retention-days: 30
